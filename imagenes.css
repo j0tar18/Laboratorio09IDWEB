@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #4a7348;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background: linear-gradient(135deg, #253424 0%, #4a7348 100%);
+    padding: 2rem;
+    text-align: center;
+}
+
+header h1 {
+    color: #c2eac0;
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    letter-spacing: 2px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+nav li {
+    padding: 0.8rem 1.5rem;
+    background-color: rgba(194, 234, 192, 0.2);
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: #c2eac0;
+    font-weight: 500;
+    border: 2px solid transparent;
+}
+
+nav li:hover {
+    background-color: #c2eac0;
+    color: #253424;
+    border-color: #c2eac0;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+main {
+    background-color: #c2eac0;
+    padding: 3rem 2rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2.5rem;
+    flex: 1;
+}
+
+article {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+article:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+article img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+article:hover img {
+    transform: scale(1.1);
+}
+
+article h2 {
+    color: #253424;
+    padding: 1.5rem;
+    font-size: 1.4rem;
+    font-weight: 600;
+    background: linear-gradient(to right, #c2eac0, transparent);
+    border-left: 4px solid #4a7348;
+    transition: all 0.3s ease;
+}
+
+article:hover h2 {
+    background: linear-gradient(to right, #4a7348, transparent);
+    color: #ffffff;
+}
+
+footer {
+    background: linear-gradient(135deg, #253424 0%, #4a7348 100%);
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 -4px 6px rgba(0, 0, 0, 0.1);
+    margin-top: auto;
+}
+
+footer p {
+    color: #c2eac0;
+    font-size: 1rem;
+    letter-spacing: 1px;
+}
